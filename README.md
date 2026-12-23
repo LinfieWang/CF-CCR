@@ -15,7 +15,7 @@ The video shows 1× wall-clock registration on **Human CT Case 01** (66 vascular
 
 A few notes on the timing and visualization:
 
-- Each timer tracks a single online registration run on one CPU core, excluding offline setup, file I/O, ICP rigid alignment, profiling statistics,terminal screening scoring, and rendering. The Core i7-6700K timing comes from a separate single-case run.
+- Each timer tracks a single online registration run on one CPU core, excluding offline setup, file I/O, ICP rigid alignment, profiling statistics, terminal screening, scoring, and rendering. The Core i7-6700K timing comes from a separate single-case run.
 - For playback, the mesh is interpolated between checkpoints from matching replays that reproduce the exact final vertex positions. The colorbar caps at 20 mm for contrast, while mean TRE is computed from the unclipped distances.
 - Case 01 uses the primary CT setting from Fig. 4(d) (Supplementary Video 3 accompanying the manuscript shows an auxiliary setting on the same case). Across all 40 human CT pairs at 50% coverage, mean TRE drops from **12.871 mm** after rigid alignment to **5.834 mm**, improving on 37/40 cases.
 
