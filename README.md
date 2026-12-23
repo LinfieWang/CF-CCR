@@ -4,7 +4,7 @@
 
 ## Single-Core Runtime Demo (Human CT)
 
-[Watch or download the 1080p demonstration video (MP4)](assets/runtime_cpu_comparison.mp4)
+https://github.com/user-attachments/assets/2bcaf4aa-2cb3-419a-adc4-25707e801639
 
 The video shows 1× wall-clock registration on **Human CT Case 01** (66 vascular landmarks, simulated 50% anterior surface coverage, rigid mean TRE **4.217 mm**) running on a single CPU core with no GPU:
 
